@@ -15,11 +15,11 @@ pack.
 
 There are some available Bloge packs:
 
-Name | Description | Author
------|-------------|-------
-[Starter pack](https://github.com/bloge/starter-pack) | Really basic pack PHP content and renderer | bloge
-[Advanced pack](https://github.com/bloge/advanced-pack) | FrontMatter (YAML header / Markdown content) and Twig renderer | bloge
-[Meta out pack](https://github.com/bloge/meta-out-pack) | Keeps your meta data out of content files (based on advanced pack) | bloge
+Name | Packagist name | Description | Author
+-----|----------------|-------------|-------
+[Starter pack](https://github.com/bloge/starter-pack) | `bloge/starter-pack` | Really basic pack PHP content and renderer | bloge
+[Advanced pack](https://github.com/bloge/advanced-pack) | `bloge/advanced-pack` | FrontMatter (YAML header / Markdown content) and Twig renderer | bloge
+[Meta out pack](https://github.com/bloge/meta-out-pack) | `bloge/meta-out-pack` | Keeps your meta data out of content files (based on advanced pack) | bloge
 
 Don't by shy, if you have one, add your own in the end of the table 
 (with link on pack repo and your profile) :wink:  
