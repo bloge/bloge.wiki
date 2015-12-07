@@ -1,5 +1,5 @@
-To get started with Bloge and grasp its basics, let's recreate Bloge's 
-[starter pack](https://github.com/bloge/starter-pack) `bloge/starter-pack`.
+To get started with Bloge and grasp its basics, let's create a pack which is 
+similar to Bloge's [starter pack](https://github.com/bloge/starter-pack).
 
 ### Getting `bloge/bloge` package
 
@@ -58,8 +58,8 @@ those directories in the project directory.
 
 ### Content
 
-We have already ready-to-use basic app, but we still can't use it without some 
-content, theme and front-controller.
+We have already ready-to-use basic app, but we still can't use it without content, 
+theme and front-controller.
 
 To keep this tutorial plain simple, we're going to create only two content files 
 in content directory `index.php` and `404.php`, however, you can create as much 
@@ -94,7 +94,7 @@ file for key `content`, so the format of content file should be like:
 ```
 
 `404.php` is an error content file. It's going to be displayed in case if 
-content provider couldn't find any content in content folder:
+content provider couldn't find any content in content directory:
 
 ```html
 <p>This page wasn't found!</p>
@@ -127,6 +127,9 @@ theme directory:
     </body>
 </html>
 ```
+
+We don't need anything else, because resulted pack would have only one layout 
+and no blocks at all. 
 
 ### Front controller
 
@@ -163,13 +166,13 @@ aim of this tutorial.
 
 ### Let's compile it!
 
-You may have this question on your mind: why would we create a separate file 
+You may have a question on your mind: why would we create a separate file 
 `app.php` with `return $app` if we just could initialize app in our 
 front-controller?
 
-Simple! To compile our app, we need it to be in a separate file. Static website 
-compiler works via command line and accepts two arguments: PHP file which 
-returns app and folder destination.
+That's a good question! To compile our app, we need it to be in a separate file. 
+Static website compiler works via command line and accepts two arguments: PHP 
+file which returns app and destination directory.
 
 Create a writable directory `build` and run a command from the project's 
 directory:
@@ -188,9 +191,5 @@ Then your website has successfully compiled. Congratulations!
 In this document, you've learned Bloge's basics, how to create a basic pack, and 
 how to build your dynamic website into static.
 
-Check out Bloge [packs](./Packs) to see different content formats, theme 
-renderers, and etc. in action!
-
-Keep in my mind, if you have some random logic, or logic which is based on 
-users input (`$_SERVER`, `$_GET`, `$_POST`, etc.) in your templates, the 
-compiled static website will display this data statically.
+Check out Bloge [packs](./Packs) to see packs with different content formats, 
+theme renderers, and etc. in action!
