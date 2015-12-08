@@ -1,12 +1,13 @@
-**Bloge** `/blɒgi:/` is a flexible PHP static website framework.
+**Bloge** `/blɒgi:/` is a static website framework for PHP.
 
-Bloge focuses on simple and, at the same time, flexible API for building 
-static websites. It's ideal for content-driven (but static) websites like 
-personal blogs, visit cards, galleries, landing pages, and/or documentations. 
+Bloge focuses on simple and flexible API for building static websites. 
+It's ideal for content-driven (but static) websites like personal blogs, visit 
+cards, galleries, landing pages, and/or documentations. 
 
-Bloge gives you complete freedom over your content and content rendering. 
-Although, if you don't want to waste time on determining which format, renderer, 
-or storage to use, check out ready-to-use Bloge [packs](./Packs).
+Bloge gives you complete freedom over your content format, storage, rendering, 
+and much more.
 
-This documentation is hosted on GitHub in `bloge/bloge` 
-[repository](https://github.com/bloge/bloge).
+You can start with Bloge either by completing 
+[Getting Started](./Getting-Started) tutorial or installing and using 
+ready-to-use Bloge [packs](./Packs). For in-depth information, see the topics 
+in table of content in sidebar.
