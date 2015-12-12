@@ -11,7 +11,7 @@ tutorial to get the basic idea of how to create a Bloge pack.
 
 ### Requirements
 
-For consistency, please comply to these requirements:
+For consistency, please comply to following requirements:
 
 * `index.php`– front controller which routes URL to the right content file
   on web server.
@@ -23,9 +23,9 @@ For consistency, please comply to these requirements:
 * `README.md` – read me file with pack's name, description and how-to install 
   instruction.
 
-If you have any questions about these requirements, or you aren't sure how to 
-comply with these rules, check out bloge 
-[Starter Pack](https://github.com/bloge/starter-pack) or contact me via mail 
+If you have any questions about requirements, or you aren't sure how to comply 
+with these rules, check out bloge 
+[Starter Pack](https://github.com/bloge/starter-pack) or contact me via mail: 
 <volter925@gmail.com>.
 
 ### List of packs
