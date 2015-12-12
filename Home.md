@@ -7,6 +7,9 @@ cards, galleries, landing pages, and/or documentations.
 Bloge gives you complete freedom over your content format, storage, rendering, 
 and much more.
 
+With Bloge, you can either host your website on PHP hosting/VPS or compile your 
+website to static HTML and host it on github pages, for example.
+
 You can start with Bloge either by completing 
 [Getting Started](./Getting-Started) tutorial or installing and using 
 ready-to-use Bloge [packs](./Packs). For in-depth information, see the topics 
